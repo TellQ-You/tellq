@@ -82,7 +82,7 @@ const PRODUCT_DATA = [
         // 商品詳細欄に表示する販売予定の説明文。
         upcomingText: "販売情報は公式インスタグラムを確認ください",
         // MORE ITEMSのCOMING SOONの下に表示する文言。商品ごとに編集できます。
-        moreItemsUpcomingText: "販売開始までしばらくお待ちください",
+        moreItemsUpcomingText: "販売までお待ちください",
         // BASEの商品ページURL。未設定の場合は下の BASE_SHOP_URL に移動します。
         baseUrl: "https://tellqyou.base.shop/",
         // 写真ごとの注意事項。数字は表示順（1始まり）。未設定の番号は表示されません。
@@ -96,7 +96,7 @@ const PRODUCT_DATA = [
         ],
 
         category: "TELLQ / UPCYCLED COLLECTION",
-        name: "<span class='tellq-product-name-en'>TellQ</span><br><span class='tellq-product-name-ja'>Hand Warmer-<br>ハンドウォーマー</span>",
+        name: "<span class='tellq-product-name-en'>TellQ<br>Hand Warmer</span><br><span class='tellq-product-name-ja'>ハンドウォーマー</span>",
         price: "¥----",//"¥8,800",
         // TellQ v6.30 code audit: dormant field; current product copy is supplied by information[].
         // description: "現在検討中の商品です。",
