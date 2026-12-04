@@ -36,25 +36,31 @@ const PRODUCT_DATA = [
         // 全カラー共通：default: { 3: "3枚目の注意", 5: "5枚目の注意" }
         // カラー別：black: { 5: "BLACKの5枚目だけ別の注意" }（defaultより優先）
         photoNotes: {
-            wineRed: {
+            wineRedA: {
                 1: "wineRed(パターンA)",
                 2: "wineRed(パターンA)",
                 3: "wineRed(パターンA)",
-                4: "wineRed(パターンA)",
-                5: "wineRed(パターンB)",
-                6: "wineRed(パターンB)",
-                7: "wineRed(パターンB)",
-                8: "wineRed(パターンB)",
-                9: "wineRed(パターンC)",
-                10: "wineRed(パターンC)",
-                11: "wineRed(パターンC)",
-                12: "wineRed(パターンC)"
-
+                4: "wineRed(パターンA)"
+            },
+            wineRedB: {
+                1: "wineRed(パターンB)",
+                2: "wineRed(パターンB)",
+                3: "wineRed(パターンB)",
+                4: "wineRed(パターンB)"
+            },
+            wineRedC: {
+                1: "wineRed(パターンC)",
+                2: "wineRed(パターンC)",
+                3: "wineRed(パターンC)",
+                4: "wineRed(パターンC)"
             }
         },
         // 販売予定商品のカラー別設定。画像追加後に photoNumbers を編集します。
         variants: [
-            { key: "wineRed", label: "WINERED", displayName: "WINERED", status: "available", color: "#af3535", imagePrefix: "Scarf-XmasVer-", imageExtension: "JPG", photoNumbers: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], baseUrl: "https://tellqyou.base.shop/" }
+            { key: "wineRedA", label: "WINERED - (A)", displayName: "WINERED - (A)", status: "available", color: "#af3535", imagePrefix: "Scarf-XmasVer-", imageExtension: "JPG", photoNumbers: [1, 2, 3, 4], baseUrl: "https://tellqyou.base.shop/" },
+            { key: "wineRedB", label: "WINERED - (B)", displayName: "WINERED - (B)", status: "available", color: "#af3535", imagePrefix: "Scarf-XmasVer-", imageExtension: "JPG", photoNumbers: [5, 6, 7, 8], baseUrl: "https://tellqyou.base.shop/" },
+            { key: "wineRedC", label: "WINERED - (C)", displayName: "WINERED - (C)", status: "available", color: "#af3535", imagePrefix: "Scarf-XmasVer-", imageExtension: "JPG", photoNumbers: [9, 10, 11, 12], baseUrl: "https://tellqyou.base.shop/" }
+        
         ],
 
         category: "TELLQ / UPCYCLED COLLECTION",
